@@ -1,0 +1,134 @@
+FILES IN THE ARCHIVE
+        0.0 MB  2024-34-3/data/test_labels.csv
+      214.9 MB  2024-34-3/data/test_operational_readouts.csv
+        0.2 MB  2024-34-3/data/test_specifications.csv
+     1219.2 MB  2024-34-3/data/train_operational_readouts.csv
+        1.1 MB  2024-34-3/data/train_specifications.csv
+        0.3 MB  2024-34-3/data/train_tte.csv
+        0.0 MB  2024-34-3/data/validation_labels.csv
+      215.6 MB  2024-34-3/data/validation_operational_readouts.csv
+        0.2 MB  2024-34-3/data/validation_specifications.csv
+        0.2 MB  2024-34-3/documentation/2024_IDA_challenge_v2.pdf
+        3.3 MB  2024-34-3/documentation/Scania_Component_X.pdf
+        0.0 MB  sha256.txt
+train      readouts  -> train_operational_readouts.csv
+train      specs     -> train_specifications.csv
+train      labels    -> train_tte.csv
+validation readouts  -> validation_operational_readouts.csv
+validation specs     -> validation_specifications.csv
+validation labels    -> validation_labels.csv
+test       readouts  -> test_operational_readouts.csv
+test       specs     -> test_specifications.csv
+test       labels    -> test_labels.csv
+
+TRAIN labels: 23,550 rows; columns ['vehicle_id', 'length_of_study_time_step', 'in_study_repair']
+TRAIN specifications: 23,550 rows; columns ['vehicle_id', 'Spec_0', 'Spec_1', 'Spec_2', 'Spec_3', 'Spec_4', 'Spec_5', 'Spec_6', 'Spec_7']
+
+VALIDATION labels: 5,046 rows; columns ['vehicle_id', 'class_label']
+VALIDATION specifications: 5,046 rows; columns ['vehicle_id', 'Spec_0', 'Spec_1', 'Spec_2', 'Spec_3', 'Spec_4', 'Spec_5', 'Spec_6', 'Spec_7']
+
+TEST labels: 5,045 rows; columns ['vehicle_id', 'class_label']
+TEST specifications: 5,045 rows; columns ['vehicle_id', 'Spec_0', 'Spec_1', 'Spec_2', 'Spec_3', 'Spec_4', 'Spec_5', 'Spec_6', 'Spec_7']
+
+TRAINING: repaired in study: {0: 21278, 1: 2272}
+TRAINING: length of study, by repair status:
+                   count   mean   std    min    25%    50%    75%    max
+in_study_repair                                                         
+0                21278.0  243.2  89.2  121.0  165.2  219.0  316.4  510.0
+1                 2272.0  214.0  80.3   73.4  148.6  208.4  276.2  482.0
+
+VALIDATION: class counts: {0: 4910, 1: 16, 2: 14, 3: 30, 4: 76}
+VALIDATION: trucks within 48 time steps of a failure (classes 1 to 4): 136
+
+TEST: class counts: {0: 4903, 1: 26, 2: 15, 3: 41, 4: 60}
+TEST: trucks within 48 time steps of a failure (classes 1 to 4): 142
+
+SPECIFICATIONS: number of different values per column (training): {'Spec_0': 3, 'Spec_1': 29, 'Spec_2': 21, 'Spec_3': 4, 'Spec_4': 2, 'Spec_5': 5, 'Spec_6': 17, 'Spec_7': 9}
+
+TRAIN readings: 1,122,452 rows, 23,550 trucks, 105 measurement columns
+  time step: min 0.0, max 507.4
+  share of missing values, all measurement columns together: 0.301%
+  columns with most missing (%): {'291_0': 0.858, '291_10': 0.858, '291_9': 0.858, '291_8': 0.858, '291_2': 0.858}
+  readings per truck: median 43, min 5, max 303
+
+VALIDATION readings: 196,227 rows, 5,046 trucks, 105 measurement columns
+  time step: min 0.0, max 456.6
+  share of missing values, all measurement columns together: 0.293%
+  columns with most missing (%): {'291_0': 0.808, '291_10': 0.808, '291_9': 0.808, '291_8': 0.808, '291_2': 0.808}
+  readings per truck: median 34, min 1, max 209
+
+TEST readings: 198,140 rows, 5,045 trucks, 105 measurement columns
+  time step: min 0.0, max 447.6
+  share of missing values, all measurement columns together: 0.319%
+  columns with most missing (%): {'291_0': 0.895, '291_10': 0.895, '291_9': 0.895, '291_8': 0.895, '291_2': 0.895}
+  readings per truck: median 34, min 1, max 262
+
+REDUCED readings table: 57,191 rows, 112 columns
+Measurement columns: ['171_0', '666_0', '427_0', '837_0', '167_0', '167_1', '167_2', '167_3', '167_4', '167_5', '167_6', '167_7', '167_8', '167_9', '309_0', '272_0', '272_1', '272_2', '272_3', '272_4', '272_5', '272_6', '272_7', '272_8', '272_9', '835_0', '370_0', '291_0', '291_1', '291_2', '291_3', '291_4', '291_5', '291_6', '291_7', '291_8', '291_9', '291_10', '158_0', '158_1', '158_2', '158_3', '158_4', '158_5', '158_6', '158_7', '158_8', '158_9', '100_0', '459_0', '459_1', '459_2', '459_3', '459_4', '459_5', '459_6', '459_7', '459_8', '459_9', '459_10', '459_11', '459_12', '459_13', '459_14', '459_15', '459_16', '459_17', '459_18', '459_19', '397_0', '397_1', '397_2', '397_3', '397_4', '397_5', '397_6', '397_7', '397_8', '397_9', '397_10', '397_11', '397_12', '397_13', '397_14', '397_15', '397_16', '397_17', '397_18', '397_19', '397_20', '397_21', '397_22', '397_23', '397_24', '397_25', '397_26', '397_27', '397_28', '397_29', '397_30', '397_31', '397_32', '397_33', '397_34', '397_35']
+
+FINAL TABLE: 57191 rows, 123 columns
+Rows by group and kind:
+group       row_kind
+test        last         5045
+train       last        23550
+            random      23550
+validation  last         5046
+Trucks without a label: 0
+Trucks without specifications: 0
+
+TRAINING: length of study minus time of last reading, by repair status:
+                   count  mean    std  min  25%  50%  75%    max
+in_study_repair                                                 
+0.0              21278.0  5.77  11.88  0.2  0.8  2.2  5.2  324.6
+1.0               2272.0  3.87  11.76  0.2  0.6  1.8  4.0  260.0
+
+Time of last reading, by group:
+              count   mean   std   min    25%    50%    75%    max
+group                                                             
+test         5045.0  192.0  89.9  10.2  113.0  171.6  267.0  447.6
+train       23550.0  234.8  89.4  11.2  157.8  215.2  305.4  507.4
+validation   5046.0  191.1  89.3  19.2  116.4  169.4  263.2  456.6
+
+VALIDATION: time of last reading by class:
+              count   mean    50%
+class_label                      
+0.0          4910.0  191.8  170.0
+1.0            16.0  166.7  153.1
+2.0            14.0  194.2  203.2
+3.0            30.0  148.9  126.0
+4.0            76.0  169.4  160.8
+VALIDATION: number of readings by class:
+              count  mean   50%
+class_label                    
+0.0          4910.0  38.9  34.0
+1.0            16.0  33.2  29.0
+2.0            14.0  42.9  45.5
+3.0            30.0  31.6  28.0
+4.0            76.0  39.4  33.0
+
+TEST: time of last reading by class:
+              count   mean    50%
+class_label                      
+0.0          4903.0  192.6  172.2
+1.0            26.0  148.1  123.0
+2.0            15.0  182.2  172.6
+3.0            41.0  172.1  148.4
+4.0            60.0  175.8  160.5
+TEST: number of readings by class:
+              count  mean   50%
+class_label                    
+0.0          4903.0  39.3  34.0
+1.0            26.0  34.2  28.5
+2.0            15.0  36.5  32.0
+3.0            41.0  36.2  30.0
+4.0            60.0  39.5  34.0
+
+First rows of the final table (first 12 columns):
+   group  vehicle_id  time_step       171_0     666_0        427_0     837_0    167_0      167_1       167_2       167_3       167_4
+0  train           0      507.4  10189950.0  372685.0          NaN   41670.0      NaN        NaN         NaN         NaN         NaN
+1  train           2      281.0   5648790.0  289371.0  233978576.0   68717.0  10415.0  9137870.0  74655624.0  45991624.0  65888584.0
+2  train           3      291.2   7603590.0  230831.0  273813376.0  100121.0   5918.0  8225139.0  17004224.0  10504195.0  30792854.0
+3  train           4      203.0   4842780.0  210381.0  174662976.0  152385.0   7128.0  4342398.0  13348382.0  11538870.0  30085352.0
+4  train           5      357.6   6623040.0  280531.0  246994784.0  164673.0      NaN        NaN         NaN         NaN         NaN
+
+Saved scania_reduced.parquet: 27.7 MB

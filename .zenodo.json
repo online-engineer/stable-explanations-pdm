@@ -1,0 +1,19 @@
+{
+  "title": "Do Stable Explanations Mean Correct Explanations? Code, analysis plans and results",
+  "upload_type": "software",
+  "description": "Code, analysis plans and results for the paper 'Do Stable Explanations Mean Correct Explanations? A Test Against Known Failure Rules in Predictive Maintenance'. Part A scores explanations of failure predictions on the AI4I 2020 dataset against its published failure rules and tests whether stability and agreement indicate correctness. Part B applies the same checks to real trucks in the SCANIA Component X dataset.",
+  "creators": [
+    {"name": "Chukwu, Victor Chimaobi", "affiliation": "Federal University of Technology Owerri", "orcid": "0009-0003-3817-4401"},
+    {"name": "Chukwuemeka, Kingsley Chinedu", "affiliation": "Federal University of Technology Owerri", "orcid": "0000-0002-3588-4059"},
+    {"name": "Onyia, Joseph Nkwachukwu", "affiliation": "Federal University of Technology Owerri", "orcid": "0009-0008-9317-2448"},
+    {"name": "Chilaka, Rosemary Chinomso", "affiliation": "Federal University of Technology Owerri", "orcid": "0009-0009-4474-788X"},
+    {"name": "Igwe, Chukwujindum Elvis", "affiliation": "Leeds Beckett University"},
+    {"name": "Kazeem, Adebola A.", "affiliation": "Olabisi Onabanjo University"}
+  ],
+  "license": "MIT",
+  "keywords": ["explainable artificial intelligence", "predictive maintenance", "SHAP", "LIME", "Shapley values", "explanation stability", "AI4I 2020", "SCANIA Component X"],
+  "related_identifiers": [
+    {"identifier": "10.24432/C5HS5C", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5878/bnh5-ka77", "relation": "references", "scheme": "doi"}
+  ]
+}
